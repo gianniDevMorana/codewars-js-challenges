@@ -1,5 +1,4 @@
 function grow(x){
-
-  console.log(x.slice(" "));
+  return x.reduce((acc, num) => acc * num, 1);
 }
 console.log(grow([1, 2, 3]));
